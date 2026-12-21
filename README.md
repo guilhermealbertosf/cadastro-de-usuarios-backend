@@ -1,5 +1,9 @@
 # ⚙️ Cadastro de Usuários — Back-end (API)
 
+<img width="1723" height="801" alt="Captura de tela de 2026-12-21 15-40-07" src="https://github.com/user-attachments/assets/250119ef-097f-475a-b213-01674f7777b5" />
+
+
+
 ![Node.js](https://shields.io)
 ![Express](https://shields.io)
 ![Prisma](https://shields.io)
